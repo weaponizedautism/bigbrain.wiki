@@ -3,4 +3,4 @@ Welcome to the bigbrain wiki!
 Important tools:
 * [GitHub Desktop](https://desktop.github.com/)
 * [Chocolatey windows package manager](https://chocolatey.org) `cinst elixir`
-* `mix archive.install https://github.com/phoenixframework/archives/raw/master/phx_new.ez`
+* Phoenix Framework `mix archive.install https://github.com/phoenixframework/archives/raw/master/phx_new.ez`
