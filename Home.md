@@ -1,4 +1,5 @@
 Welcome to the bigbrain wiki!
 
 Important tools:
-* [https://chocolatey.org](Chocolatey windows package manager) `cinst elixir`
+* [Chocolatey windows package manager](https://chocolatey.org) `cinst elixir`
+* [GitHub Desktop](https://desktop.github.com/)
